@@ -1,0 +1,25 @@
+// const path = require('path');  // No ./ for built-in modules!
+
+// const pathObj = path.parse(__filename);
+// console.log(pathObj);
+
+// const os = require('os');
+
+// const totalMemory = os.totalmem();
+// const freeMemory = os.freemem();
+// const osType = os.type();
+// const uptime = os.uptime();
+
+// console.log(`Total Memory: ${totalMemory}`);
+// console.log(`Free Memory: ${freeMemory}`);
+// console.log(`OS Type: ${osType}`);
+
+const fs = require('fs');
+
+fs.readdir('./', function(err, files) {
+    if (err) {
+        console.log('Error', err);
+    } else {
+        console.log('Result', files);
+    }
+});
